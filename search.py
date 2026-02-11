@@ -1,6 +1,6 @@
 import urllib.parse
   
-  
+   
 """
 Todo: - Add error handling for user inputs
       - Add more websites to search
